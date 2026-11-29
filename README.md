@@ -1,6 +1,6 @@
 # Estação Meteorológica IoT — Dashboard Web
 
-**Vídeo de demonstração:** inserir link do vídeo.
+**Vídeo de demonstração:** [Link do vídeo](https://youtu.be/cAf6Af31njk)
 
 **Dashboard publicado:** https://estacao-meteorologica-front.onrender.com
 
